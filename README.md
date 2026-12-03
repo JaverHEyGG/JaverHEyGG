@@ -118,7 +118,7 @@ Hey, I'm **Egor Bil** (`@JaverHEyGG` · **JaverHEY**) — a systems-focused deve
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=JaverHEyGG&background=0D1117&border=30363D&stroke=30363D&ring=39D353&fire=39D353&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=39D353&sideLabels=58A6FF&dates=8B949E&border_radius=12" alt="GitHub Streak Stats" height="175" />
   &nbsp;
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=JaverHEyGG&theme=github_dark&utcOffset=2" alt="Productive Time" height="175" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=JaverHEyGG&theme=github_dark" alt="GitHub Summary Stats" height="175" />
 </p>
 
 ---
