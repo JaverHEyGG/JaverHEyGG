@@ -285,7 +285,7 @@ def generate_banner_svg():
 
 def generate_about_chip_svg():
     # Monochrome + emerald hardware/silicon illustration for the right side of "About Me" (ref #3 style)
-    svg = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 320" width="380" height="320" role="img" aria-label="STM32H743 Cortex-M7 and Hypervisor Silicon Art">
+    svg = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="-18 0 398 320" width="398" height="320" role="img" aria-label="STM32H743 Cortex-M7 and Hypervisor Silicon Art">
   <defs>
     <linearGradient id="chipBody" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#1c2128"/>

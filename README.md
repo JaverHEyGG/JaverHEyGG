@@ -18,9 +18,9 @@
 
 <h2 align="center">🚀 About Me</h2>
 
-<img align="right" width="345" src="./assets/about-chip.svg" alt="STM32H743 Cortex-M7 Silicon Telemetry" />
+<img align="right" width="320" src="./assets/about-chip.svg" alt="STM32H743 Cortex-M7 Silicon Telemetry" />
 
-Hey, I'm **Egor Bil** (`@JaverHEyGG` · **JaverHEY**) — a systems-focused developer obsessed with how software talks directly to metal.
+Hey, I'm **Egor Bil** (`@JaverHEyGG` · **JaverHEY**) — a systems-focused developer obsessed with how software talks directly to silicon.
 
 - ⚙️ **Emulation & Virtualization** — Building hardware-accurate emulators from scratch in **C++20**, including an `STM32H743` / ARM Cortex-M7 emulator and an experimental **PlayStation 5** hypervisor (`WHP`/`KVM`) + **Vulkan** research project.
 - 🔬 **Bare-Metal Porting** — Ported **GTA: San Andreas** (`gta-reversed`) to bare-metal **ARM Cortex-M7** (`480 MHz`, `FPv5-D16`, `LTDC 320×240 RGB565`, `SDMMC1` asset streaming).
@@ -95,12 +95,12 @@ Hey, I'm **Egor Bil** (`@JaverHEyGG` · **JaverHEY**) — a systems-focused deve
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/ARM_Cortex--M7-0d1117?style=for-the-badge&logo=arm&logoColor=39d353" alt="ARM Cortex-M7" />
-  <img src="https://img.shields.io/badge/STM32H743-0d1117?style=for-the-badge&logo=stmicroelectronics&logoColor=58a6ff" alt="STM32H743" />
-  <img src="https://img.shields.io/badge/Vulkan-0d1117?style=for-the-badge&logo=vulkan&logoColor=f85149" alt="Vulkan" />
-  <img src="https://img.shields.io/badge/x86--64_Hypervisor-0d1117?style=for-the-badge&logo=intel&logoColor=58a6ff" alt="Hypervisor" />
-  <img src="https://img.shields.io/badge/ESP32_%2F_M5Stick-0d1117?style=for-the-badge&logo=espressif&logoColor=39d353" alt="ESP32" />
-  <img src="https://img.shields.io/badge/Assembly_%26_LD-0d1117?style=for-the-badge&logo=gnu&logoColor=e6edf3" alt="Assembly" />
+  <img src="https://img.shields.io/badge/ARM_Cortex--M7-161b22?style=for-the-badge&logo=arm&logoColor=39d353" alt="ARM Cortex-M7" />
+  <img src="https://img.shields.io/badge/STM32H743-161b22?style=for-the-badge&logo=stmicroelectronics&logoColor=58a6ff" alt="STM32H743" />
+  <img src="https://img.shields.io/badge/Vulkan-161b22?style=for-the-badge&logo=vulkan&logoColor=f85149" alt="Vulkan" />
+  <img src="https://img.shields.io/badge/x86--64_Hypervisor-161b22?style=for-the-badge&logo=intel&logoColor=58a6ff" alt="Hypervisor" />
+  <img src="https://img.shields.io/badge/ESP32_%2F_M5Stick-161b22?style=for-the-badge&logo=espressif&logoColor=39d353" alt="ESP32" />
+  <img src="https://img.shields.io/badge/Assembly_%26_LD-161b22?style=for-the-badge&logo=gnu&logoColor=e6edf3" alt="Assembly" />
 </p>
 
 ---
